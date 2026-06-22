@@ -1,0 +1,14 @@
+node_modules/
+dist/
+test-results/
+playwright-report/
+coverage/
+.vite/
+Text?laze/
+*.zip
+*.crx
+.env
+.env.*
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
